@@ -11,7 +11,7 @@ Ajout de super(immatriculation); dans Voiture
 
 Dans moto, tarifHoraire, au lieu de tarifHorraire
 
-        this.places = new Vehicule[capacite]; À la place de Vehicule[] places new Vehicule[capacite];
+this.places = new Vehicule[capacite]; À la place de Vehicule[] places new Vehicule[capacite];
 
 Public String jauge(), problème de boucle infini, il fallait une boucle for, sinon i restait inférieur à 10, et la boucle while ne s’arrêtait pas.
 
